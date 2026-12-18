@@ -1,6 +1,6 @@
 /* Shared site footer. Modernist chrome (greyscale + GHXSTSHIP Green).
  * Rendered once in the root layout. Internal links use next/link; external
- * (atlvs.pro) and social links use plain anchors with inline Lucide-style
+ * (GHXSTSHIP.tech) and social links use plain anchors with inline Lucide-style
  * SVGs (no icon-font dependency). Styles live in modernist.css. */
 
 import Link from "next/link";
@@ -37,15 +37,15 @@ const RESOURCES = [
 ];
 
 const PLATFORMS = [
-  { href: "https://atlvs.pro", label: "ATLVS" },
-  { href: "https://atlvs.pro/compvss", label: "COMPVSS" },
-  { href: "https://atlvs.pro/gvteway", label: "GVTEWAY" },
-  { href: "https://atlvs.pro/legend", label: "LEG3ND" },
+  { href: "https://ghxstship.tech/atlas", label: "Atlas" },
+  { href: "https://ghxstship.tech/atlas", label: "Compass" },
+  { href: "https://ghxstship.tech/atlas", label: "Gateway" },
+  { href: "https://ghxstship.tech/atlas", label: "Legend" },
 ];
 
 const SOCIAL = [
   {
-    href: "https://www.instagram.com/ghxstship.tours",
+    href: "https://www.instagram.com/ghxstship.pro",
     label: "Instagram",
     d: "M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm5.5-1.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z",
   },
@@ -60,7 +60,7 @@ const SOCIAL = [
     d: "M22 12s0-3.3-.4-4.9a2.6 2.6 0 0 0-1.8-1.8C18.2 4.9 12 4.9 12 4.9s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7C2 8.7 2 12 2 12s0 3.3.4 4.9c.2.9.9 1.6 1.8 1.8 1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9zM10 15.5v-7l6 3.5z",
   },
   {
-    href: "https://www.tiktok.com/@ghxstship.tours",
+    href: "https://www.tiktok.com/@ghxstship.pro",
     label: "TikTok",
     d: "M16.6 3c.4 2.1 1.8 3.5 4 3.7v3c-1.5 0-2.9-.5-4-1.3v6.2a5.9 5.9 0 1 1-5.9-5.9c.3 0 .7 0 1 .1v3.1a2.8 2.8 0 1 0 1.9 2.7V3h3z",
   },
