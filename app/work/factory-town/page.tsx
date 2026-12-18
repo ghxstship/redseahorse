@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Factory Town | Case Study",
   description: "Factory Town, Hialeah, venue and site operations across a seven-acre open-air entertainment district built in a 1946 mattress factory, run season after season through Miami Music Week and Art Basel.",
   keywords: ["Factory Town Miami", "Hialeah venue operations", "warehouse venue production", "Miami Music Week", "Art Basel Miami events", "multi-stage site operations"],
-  alternates: { canonical: "https://ghxstship.tours/work/factory-town" },
+  alternates: { canonical: "https://www.ghxstship.yachts/work/factory-town" },
   openGraph: {"siteName": "GHXSTSHIP", "type": "website", "locale": "en_US", "images": [{"url": "https://images.unsplash.com/photo-1574391884720-bbc3740c59d1?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format", "width": 1200, "height": 630, "alt": "Crowd in a warehouse venue under structural lighting"}]},
   twitter: {"card": "summary_large_image", "images": ["https://images.unsplash.com/photo-1574391884720-bbc3740c59d1?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format"]},
 };
@@ -129,8 +129,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Factory Town", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://ghxstship.tours/"}, "about": "Venue & Site Operations", "locationCreated": {"@type": "Place", "name": "Factory Town", "address": "4800 NW 37th Avenue, Hialeah, Miami"}, "genre": "Venue & Site Operations", "keywords": "Factory Town Miami, Hialeah venue operations, warehouse venue production, Miami Music Week, Art Basel Miami events, multi-stage site operations", "url": "https://ghxstship.tours/work/factory-town"}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ghxstship.tours/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://ghxstship.tours/work"}, {"@type": "ListItem", "position": 3, "name": "Factory Town", "item": "https://ghxstship.tours/work/factory-town"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Factory Town", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://www.ghxstship.yachts/"}, "about": "Venue & Site Operations", "locationCreated": {"@type": "Place", "name": "Factory Town", "address": "4800 NW 37th Avenue, Hialeah, Miami"}, "genre": "Venue & Site Operations", "keywords": "Factory Town Miami, Hialeah venue operations, warehouse venue production, Miami Music Week, Art Basel Miami events, multi-stage site operations", "url": "https://www.ghxstship.yachts/work/factory-town"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghxstship.yachts/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://www.ghxstship.yachts/work"}, {"@type": "ListItem", "position": 3, "name": "Factory Town", "item": "https://www.ghxstship.yachts/work/factory-town"}]}` }} />
     </>
   );
 }

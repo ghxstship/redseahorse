@@ -2,7 +2,8 @@
 
 The marketing site for GHXSTSHIP, a professional services firm for live and
 experiential projects. Static Next.js export, deployed on Vercel at
-[ghxstship.tours](https://ghxstship.tours).
+[GHXSTSHIP.yachts](https://www.ghxstship.yachts). The former .tours domain is
+retired.
 
 ## How the site is built
 
@@ -121,8 +122,8 @@ most often:
 
 `api/contact.js` is a Vercel function that emails through Resend. One mailbox,
 `sos@ghxstship.pro`. The sender is `ghxstship@atlvs.pro` deliberately: atlvs.pro
-is the domain verified in Resend and ghxstship.tours is not, so a "correction"
-to a .tours sender breaks every send.
+is the domain verified in Resend and the website domain is not, so a
+"correction" to a sender on the website domain breaks every send.
 
 It is rate limited: 5 sends per IP per 15 minutes, 40 per instance per hour.
 The budget is **checked on arrival but spent on a send**, so a mistyped email

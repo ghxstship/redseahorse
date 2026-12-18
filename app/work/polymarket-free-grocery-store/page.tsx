@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "The Polymarket | Case Study",
   description: "The Polymarket: New York's first free grocery store, a fully stocked five-day retail activation in the West Village where every shopper filled a tote at no cost, alongside a $1M donation to Food Bank For New York City.",
   keywords: ["Polymarket free grocery store", "West Village pop-up", "retail activation New York", "brand activation case study", "experiential retail production"],
-  alternates: { canonical: "https://ghxstship.tours/work/polymarket-free-grocery-store" },
+  alternates: { canonical: "https://www.ghxstship.yachts/work/polymarket-free-grocery-store" },
   openGraph: {"siteName": "GHXSTSHIP", "type": "website", "locale": "en_US", "images": [{"url": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format", "width": 1200, "height": 630, "alt": "Produce aisle stocked in a grocery store"}]},
   twitter: {"card": "summary_large_image", "images": ["https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format"]},
 };
@@ -129,8 +129,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "The Polymarket", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://ghxstship.tours/"}, "about": "Brand Activations", "locationCreated": {"@type": "Place", "name": "The West Village", "address": "7th Avenue at Charles Street, Lower Manhattan, New York City"}, "genre": "Brand Activations", "keywords": "Polymarket free grocery store, West Village pop-up, retail activation New York, brand activation case study, experiential retail production", "url": "https://ghxstship.tours/work/polymarket-free-grocery-store"}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ghxstship.tours/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://ghxstship.tours/work"}, {"@type": "ListItem", "position": 3, "name": "The Polymarket", "item": "https://ghxstship.tours/work/polymarket-free-grocery-store"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "The Polymarket", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://www.ghxstship.yachts/"}, "about": "Brand Activations", "locationCreated": {"@type": "Place", "name": "The West Village", "address": "7th Avenue at Charles Street, Lower Manhattan, New York City"}, "genre": "Brand Activations", "keywords": "Polymarket free grocery store, West Village pop-up, retail activation New York, brand activation case study, experiential retail production", "url": "https://www.ghxstship.yachts/work/polymarket-free-grocery-store"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghxstship.yachts/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://www.ghxstship.yachts/work"}, {"@type": "ListItem", "position": 3, "name": "The Polymarket", "item": "https://www.ghxstship.yachts/work/polymarket-free-grocery-store"}]}` }} />
     </>
   );
 }

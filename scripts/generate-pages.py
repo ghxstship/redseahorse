@@ -740,7 +740,7 @@ def main() -> None:
     # lastmod = source file mtime) instead of a hand-maintained copy.
     import datetime
 
-    host = "https://ghxstship.tours"
+    host = "https://www.ghxstship.yachts"
     entries = []
     for f in html_files:
         if f.name == "404.html":

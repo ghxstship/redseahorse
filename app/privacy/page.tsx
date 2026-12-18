@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "GHXSTSHIP privacy policy: what we collect through this site, how contact form submissions are handled, the third-party services we rely on, and how to reach us about your data.",
   keywords: ["GHXSTSHIP privacy policy", "privacy", "data", "contact form data"],
-  alternates: { canonical: "https://ghxstship.tours/privacy" },
+  alternates: { canonical: "https://www.ghxstship.yachts/privacy" },
 };
 
 export default function Page() {
@@ -103,7 +103,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"WebPage","name":"Privacy Policy | GHXSTSHIP","url":"https://ghxstship.tours/privacy","description":"GHXSTSHIP privacy policy: what this marketing site collects, how contact form submissions are handled, and how to reach us about your data.","dateModified":"2026-07-24"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"WebPage","name":"Privacy Policy | GHXSTSHIP","url":"https://www.ghxstship.yachts/privacy","description":"GHXSTSHIP privacy policy: what this marketing site collects, how contact form submissions are handled, and how to reach us about your data.","dateModified":"2026-07-24"}` }} />
     </>
   );
 }

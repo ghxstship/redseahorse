@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Gallery | Photo & Video",
   description: "The GHXSTSHIP Gallery, photography and video from festivals, concerts and tours, brand activations, immersive experiences, and sporting events produced by GHXSTSHIP.",
   keywords: ["event production photography", "festival production photos", "live event video", "experiential production gallery"],
-  alternates: { canonical: "https://ghxstship.tours/gallery" },
+  alternates: { canonical: "https://www.ghxstship.yachts/gallery" },
 };
 
 export default function Page() {
@@ -96,7 +96,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"ImageGallery","name":"GHXSTSHIP Gallery","url":"https://ghxstship.tours/gallery","about":"Photography and video from GHXSTSHIP experiential productions."}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"ImageGallery","name":"GHXSTSHIP Gallery","url":"https://www.ghxstship.yachts/gallery","about":"Photography and video from GHXSTSHIP experiential productions."}` }} />
     </>
   );
 }

@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Press & Media",
   description: "Press and media coverage of GHXSTSHIP projects, 47 articles, galleries and features across festival production, brand activations, venue operations and event technology, catalogued by project.",
   keywords: ["GHXSTSHIP press", "event production press coverage", "experiential production media", "case study coverage", "festival production press"],
-  alternates: { canonical: "https://ghxstship.tours/press" },
+  alternates: { canonical: "https://www.ghxstship.yachts/press" },
 };
 
 export default function Page() {
@@ -161,7 +161,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"CollectionPage","name":"Press & Media","description":"Coverage of GHXSTSHIP projects, catalogued by project.","url":"https://ghxstship.tours/press","isPartOf":{"@type":"WebSite","name":"GHXSTSHIP","url":"https://ghxstship.tours/"}}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"CollectionPage","name":"Press & Media","description":"Coverage of GHXSTSHIP projects, catalogued by project.","url":"https://www.ghxstship.yachts/press","isPartOf":{"@type":"WebSite","name":"GHXSTSHIP","url":"https://www.ghxstship.yachts/"}}` }} />
     </>
   );
 }

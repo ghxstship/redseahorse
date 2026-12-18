@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Salvage City Supper Club | Case Study",
   description: "Salvage City Supper Club, a post-apocalyptic immersive dinner show inside EDC Las Vegas: a 60-minute, five-course seated experience with a dozen performers, run inside a working festival footprint.",
   keywords: ["premium hospitality case study", "festival hospitality production", "immersive dinner show", "EDC Las Vegas", "Nomads Land", "supper club production"],
-  alternates: { canonical: "https://ghxstship.tours/work/salvage-city-supper-club" },
+  alternates: { canonical: "https://www.ghxstship.yachts/work/salvage-city-supper-club" },
   openGraph: {"siteName": "GHXSTSHIP", "type": "website", "locale": "en_US", "images": [{"url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format", "width": 1200, "height": 630, "alt": "Supper club table set for service"}]},
   twitter: {"card": "summary_large_image", "images": ["https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format"]},
 };
@@ -126,8 +126,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Salvage City Supper Club", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://ghxstship.tours/"}, "about": "Premium Hospitality", "locationCreated": {"@type": "Place", "name": "EDC Las Vegas", "address": "Nomads Land, Las Vegas Motor Speedway, Las Vegas"}, "genre": "Premium Hospitality", "keywords": "premium hospitality case study, festival hospitality production, immersive dinner show, EDC Las Vegas, Nomads Land, supper club production", "url": "https://ghxstship.tours/work/salvage-city-supper-club"}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ghxstship.tours/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://ghxstship.tours/work"}, {"@type": "ListItem", "position": 3, "name": "Salvage City Supper Club", "item": "https://ghxstship.tours/work/salvage-city-supper-club"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Salvage City Supper Club", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://www.ghxstship.yachts/"}, "about": "Premium Hospitality", "locationCreated": {"@type": "Place", "name": "EDC Las Vegas", "address": "Nomads Land, Las Vegas Motor Speedway, Las Vegas"}, "genre": "Premium Hospitality", "keywords": "premium hospitality case study, festival hospitality production, immersive dinner show, EDC Las Vegas, Nomads Land, supper club production", "url": "https://www.ghxstship.yachts/work/salvage-city-supper-club"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghxstship.yachts/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://www.ghxstship.yachts/work"}, {"@type": "ListItem", "position": 3, "name": "Salvage City Supper Club", "item": "https://www.ghxstship.yachts/work/salvage-city-supper-club"}]}` }} />
     </>
   );
 }

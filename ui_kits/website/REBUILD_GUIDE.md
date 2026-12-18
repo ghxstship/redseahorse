@@ -22,7 +22,7 @@ Platforms are ATLVS, COMPVSS, GVTEWAY, LEG3ND (all four, always).
 
 ## File anatomy (copy from index.html)
 1. `<!DOCTYPE html><html lang="en"><head>` with: charset, viewport,
-   description, keywords, canonical (`https://ghxstship.tours/<route>`),
+   description, keywords, canonical (`https://www.ghxstship.yachts/<route>`),
    title (`Page Name | GHXSTSHIP`), the two font preconnects, and the
    stylesheet link. **Depth matters**:
    - root pages (`about.html`): `../../modernist.css`

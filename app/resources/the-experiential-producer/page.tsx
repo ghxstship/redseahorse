@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "What an Experiential Producer Does",
   description: "An experiential producer is one accountable partner that owns scope, schedule, budget, crew, and technology for a live experience, here is how the one-producer model works for experiential and entertainment production.",
   keywords: ["experiential producer", "experiential production company", "production management partner", "one accountable partner", "live event production model"],
-  alternates: { canonical: "https://ghxstship.tours/resources/the-experiential-producer" },
+  alternates: { canonical: "https://www.ghxstship.yachts/resources/the-experiential-producer" },
 };
 
 export default function Page() {
@@ -105,8 +105,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Article","headline":"What an Experiential Producer Does","datePublished":"2026-06-06","dateModified":"2026-07-24","author":{"@type":"Organization","name":"GHXSTSHIP"},"publisher":{"@type":"Organization","name":"GHXSTSHIP"},"mainEntityOfPage":"https://ghxstship.tours/resources/the-experiential-producer"}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ghxstship.tours/"},{"@type":"ListItem","position":2,"name":"Resources","item":"https://ghxstship.tours/resources"},{"@type":"ListItem","position":3,"name":"The Log","item":"https://ghxstship.tours/resources/blog"},{"@type":"ListItem","position":4,"name":"The Experiential Producer","item":"https://ghxstship.tours/resources/the-experiential-producer"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Article","headline":"What an Experiential Producer Does","datePublished":"2026-06-06","dateModified":"2026-07-24","author":{"@type":"Organization","name":"GHXSTSHIP"},"publisher":{"@type":"Organization","name":"GHXSTSHIP"},"mainEntityOfPage":"https://www.ghxstship.yachts/resources/the-experiential-producer"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ghxstship.yachts/"},{"@type":"ListItem","position":2,"name":"Resources","item":"https://www.ghxstship.yachts/resources"},{"@type":"ListItem","position":3,"name":"The Log","item":"https://www.ghxstship.yachts/resources/blog"},{"@type":"ListItem","position":4,"name":"The Experiential Producer","item":"https://www.ghxstship.yachts/resources/the-experiential-producer"}]}` }} />
     </>
   );
 }

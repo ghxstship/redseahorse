@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "PATR\u00d3N Cristalino x Becky G | Case Study",
   description: "PATR\u00d3N Cristalino x Becky G, the US launch of PATR\u00d3N Cristalino on Olvera Street, Los Angeles, September 2024, with Becky G, Gabito Ballesteros and Tito Double P.",
   keywords: ["PATRON Cristalino launch", "Becky G", "Olvera Street Los Angeles", "product launch event production", "spirits launch activation", "Musica Mexicana event"],
-  alternates: { canonical: "https://ghxstship.tours/work/patron-cristalino-becky-g" },
+  alternates: { canonical: "https://www.ghxstship.yachts/work/patron-cristalino-becky-g" },
   openGraph: {"siteName": "GHXSTSHIP", "type": "website", "locale": "en_US", "images": [{"url": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format", "width": 1200, "height": 630, "alt": "Spirit poured over ice in a rocks glass"}]},
   twitter: {"card": "summary_large_image", "images": ["https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format"]},
 };
@@ -129,8 +129,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "PATRÓN Cristalino x Becky G", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://ghxstship.tours/"}, "about": "Product Launch", "locationCreated": {"@type": "Place", "name": "Olvera Street", "address": "Downtown Los Angeles, Los Angeles"}, "genre": "Product Launch", "keywords": "PATRON Cristalino launch, Becky G, Olvera Street Los Angeles, product launch event production, spirits launch activation, Musica Mexicana event", "url": "https://ghxstship.tours/work/patron-cristalino-becky-g"}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ghxstship.tours/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://ghxstship.tours/work"}, {"@type": "ListItem", "position": 3, "name": "PATRÓN Cristalino x Becky G", "item": "https://ghxstship.tours/work/patron-cristalino-becky-g"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "PATRÓN Cristalino x Becky G", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://www.ghxstship.yachts/"}, "about": "Product Launch", "locationCreated": {"@type": "Place", "name": "Olvera Street", "address": "Downtown Los Angeles, Los Angeles"}, "genre": "Product Launch", "keywords": "PATRON Cristalino launch, Becky G, Olvera Street Los Angeles, product launch event production, spirits launch activation, Musica Mexicana event", "url": "https://www.ghxstship.yachts/work/patron-cristalino-becky-g"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghxstship.yachts/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://www.ghxstship.yachts/work"}, {"@type": "ListItem", "position": 3, "name": "PATRÓN Cristalino x Becky G", "item": "https://www.ghxstship.yachts/work/patron-cristalino-becky-g"}]}` }} />
     </>
   );
 }

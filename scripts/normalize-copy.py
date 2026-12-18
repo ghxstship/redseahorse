@@ -13,7 +13,8 @@ Two things it holds still:
    is tailored to the industry.
 
 2. WHERE TO WRITE. One mailbox, sos@ghxstship.pro. The city addresses and
-   hello@ghxstship.tours were published in 38 places and none of them exist.
+   hello@ on the retired .tours domain were published in 38 places and none of
+   them exist.
 
 --check exits non-zero without writing, for CI.
 """

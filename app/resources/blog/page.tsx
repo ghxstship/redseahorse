@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "The Log | Dispatches on Experiential Production",
   description: "The GHXSTSHIP Log, field notes on experiential production management, operations leadership, event technology, and the nine-phase XPMS 2.6 production lifecycle.",
   keywords: ["experiential production blog", "event production field notes", "production lifecycle", "venue operations", "event technology"],
-  alternates: { canonical: "https://ghxstship.tours/resources/blog" },
+  alternates: { canonical: "https://www.ghxstship.yachts/resources/blog" },
 };
 
 export default function Page() {
@@ -99,8 +99,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Blog","name":"GHXSTSHIP Log","url":"https://ghxstship.tours/resources/blog","description":"Field notes on experiential production management, operations leadership, event technology, and the nine-phase XPMS 2.6 production lifecycle."}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ghxstship.tours/"},{"@type":"ListItem","position":2,"name":"Resources","item":"https://ghxstship.tours/resources"},{"@type":"ListItem","position":3,"name":"The Log","item":"https://ghxstship.tours/resources/blog"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Blog","name":"GHXSTSHIP Log","url":"https://www.ghxstship.yachts/resources/blog","description":"Field notes on experiential production management, operations leadership, event technology, and the nine-phase XPMS 2.6 production lifecycle."}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ghxstship.yachts/"},{"@type":"ListItem","position":2,"name":"Resources","item":"https://www.ghxstship.yachts/resources"},{"@type":"ListItem","position":3,"name":"The Log","item":"https://www.ghxstship.yachts/resources/blog"}]}` }} />
     </>
   );
 }

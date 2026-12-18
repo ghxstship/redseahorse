@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Selected Work",
   description: "Selected work from GHXSTSHIP, festivals, concerts and tours, brand activations, immersive experiences, and sporting events designed, built, crewed, and launched end to end.",
   keywords: ["experiential production portfolio", "festival production case studies", "brand activation work", "immersive experience production", "live event production company"],
-  alternates: { canonical: "https://ghxstship.tours/work/" },
+  alternates: { canonical: "https://www.ghxstship.yachts/work/" },
 };
 
 export default function Page() {
@@ -68,7 +68,7 @@ export default function Page() {
   </div>
 
 </section></main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"CollectionPage","name":"GHXSTSHIP Selected Work","url":"https://ghxstship.tours/work/","description":"Selected work from GHXSTSHIP: festivals, concerts and tours, brand activations, immersive experiences, and sporting events designed, built, crewed, and launched end to end."}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"CollectionPage","name":"GHXSTSHIP Selected Work","url":"https://www.ghxstship.yachts/work/","description":"Selected work from GHXSTSHIP: festivals, concerts and tours, brand activations, immersive experiences, and sporting events designed, built, crewed, and launched end to end."}` }} />
     </>
   );
 }

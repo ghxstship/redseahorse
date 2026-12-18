@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Accessibility",
   description: "GHXSTSHIP's accessibility statement: our WCAG 2.2 AA conformance target, what we've built for access, known limitations, and how to reach us if something isn't working for you.",
   keywords: ["accessibility statement", "WCAG 2.2 AA", "GHXSTSHIP accessibility", "inclusive design"],
-  alternates: { canonical: "https://ghxstship.tours/accessibility" },
+  alternates: { canonical: "https://www.ghxstship.yachts/accessibility" },
 };
 
 export default function Page() {
@@ -31,7 +31,7 @@ export default function Page() {
 
 <section className="wrap sec-pad-sm"><div className="read">
   <h2>Our Standard</h2>
-  <p>ghxstship.tours targets conformance with the <strong>Web Content Accessibility Guidelines (WCAG) 2.2, Level AA</strong>. That single standard is what the rules in most of our markets point at: the Americans with Disabilities Act and Section 508 in the United States, the <strong>European Accessibility Act</strong> and EN 301 549 across the EU, the Accessibility for Ontarians with Disabilities Act in Canada, and comparable law elsewhere.</p>
+  <p>GHXSTSHIP.yachts targets conformance with the <strong>Web Content Accessibility Guidelines (WCAG) 2.2, Level AA</strong>. That single standard is what the rules in most of our markets point at: the Americans with Disabilities Act and Section 508 in the United States, the <strong>European Accessibility Act</strong> and EN 301 549 across the EU, the Accessibility for Ontarians with Disabilities Act in Canada, and comparable law elsewhere.</p>
   <p><strong>Conformance status: partially conformant.</strong> Partially conformant means most of the site meets the standard and the exceptions are named below rather than hidden. This is a self-assessment, carried out by the team that built the site; we have not yet commissioned an independent audit.</p>
 
   <h2>What We've Built</h2>
@@ -71,7 +71,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"WebPage","name":"Accessibility Statement | GHXSTSHIP","url":"https://ghxstship.tours/accessibility","description":"GHXSTSHIP's accessibility conformance statement for ghxstship.tours."}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"WebPage","name":"Accessibility Statement | GHXSTSHIP","url":"https://www.ghxstship.yachts/accessibility","description":"GHXSTSHIP's accessibility conformance statement for GHXSTSHIP.yachts."}` }} />
     </>
   );
 }

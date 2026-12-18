@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Heineken Turn 4 Nightclub | Case Study",
   description: "Heineken Turn 4 Nightclub, a nightclub-format hospitality space built trackside at Turn 4 for the 2024 Formula 1 Las Vegas Grand Prix, running across the full race weekend.",
   keywords: ["F1 Las Vegas Grand Prix hospitality", "Turn 4 club", "Heineken activation", "motorsport hospitality production", "trackside nightclub build"],
-  alternates: { canonical: "https://ghxstship.tours/work/heineken-turn-4-nightclub" },
+  alternates: { canonical: "https://www.ghxstship.yachts/work/heineken-turn-4-nightclub" },
   openGraph: {"siteName": "GHXSTSHIP", "type": "website", "locale": "en_US", "images": [{"url": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format", "width": 1200, "height": 630, "alt": "Nightclub crowd under stage lighting"}]},
   twitter: {"card": "summary_large_image", "images": ["https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format"]},
 };
@@ -125,8 +125,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Heineken Turn 4 Nightclub", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://ghxstship.tours/"}, "about": "Auto & Motorsports", "locationCreated": {"@type": "Place", "name": "Formula 1 Las Vegas Grand Prix", "address": "Turn 4, Koval Straightaway, Las Vegas"}, "genre": "Auto & Motorsports", "keywords": "F1 Las Vegas Grand Prix hospitality, Turn 4 club, Heineken activation, motorsport hospitality production, trackside nightclub build", "url": "https://ghxstship.tours/work/heineken-turn-4-nightclub"}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ghxstship.tours/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://ghxstship.tours/work"}, {"@type": "ListItem", "position": 3, "name": "Heineken Turn 4 Nightclub", "item": "https://ghxstship.tours/work/heineken-turn-4-nightclub"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Heineken Turn 4 Nightclub", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://www.ghxstship.yachts/"}, "about": "Auto & Motorsports", "locationCreated": {"@type": "Place", "name": "Formula 1 Las Vegas Grand Prix", "address": "Turn 4, Koval Straightaway, Las Vegas"}, "genre": "Auto & Motorsports", "keywords": "F1 Las Vegas Grand Prix hospitality, Turn 4 club, Heineken activation, motorsport hospitality production, trackside nightclub build", "url": "https://www.ghxstship.yachts/work/heineken-turn-4-nightclub"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghxstship.yachts/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://www.ghxstship.yachts/work"}, {"@type": "ListItem", "position": 3, "name": "Heineken Turn 4 Nightclub", "item": "https://www.ghxstship.yachts/work/heineken-turn-4-nightclub"}]}` }} />
     </>
   );
 }

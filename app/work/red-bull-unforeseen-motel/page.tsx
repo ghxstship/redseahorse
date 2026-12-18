@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Red Bull Unforeseen Motel | Case Study",
   description: "Red Bull Unforeseen Motel, a motel-world brand environment built inside III Points at Mana Wynwood, Miami, 2024, programmed with Club Space residents and local artists rather than a logo on a stage.",
   keywords: ["Red Bull Unforeseen", "III Points Miami 2024", "Mana Wynwood", "brand activation case study", "festival brand environment", "Club Space residents"],
-  alternates: { canonical: "https://ghxstship.tours/work/red-bull-unforeseen-motel" },
+  alternates: { canonical: "https://www.ghxstship.yachts/work/red-bull-unforeseen-motel" },
   openGraph: {"siteName": "GHXSTSHIP", "type": "website", "locale": "en_US", "images": [{"url": "https://images.unsplash.com/photo-1727842568394-f7b5f2db1e90?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format", "width": 1200, "height": 630, "alt": "Weathered neon MOTEL sign lit at dusk"}]},
   twitter: {"card": "summary_large_image", "images": ["https://images.unsplash.com/photo-1727842568394-f7b5f2db1e90?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format"]},
 };
@@ -126,8 +126,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Red Bull Unforeseen Motel", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://ghxstship.tours/"}, "about": "Brand Activations", "locationCreated": {"@type": "Place", "name": "III Points", "address": "Mana Wynwood, Miami"}, "genre": "Brand Activations", "keywords": "Red Bull Unforeseen, III Points Miami 2024, Mana Wynwood, brand activation case study, festival brand environment, Club Space residents", "url": "https://ghxstship.tours/work/red-bull-unforeseen-motel"}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ghxstship.tours/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://ghxstship.tours/work"}, {"@type": "ListItem", "position": 3, "name": "Red Bull Unforeseen Motel", "item": "https://ghxstship.tours/work/red-bull-unforeseen-motel"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Red Bull Unforeseen Motel", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://www.ghxstship.yachts/"}, "about": "Brand Activations", "locationCreated": {"@type": "Place", "name": "III Points", "address": "Mana Wynwood, Miami"}, "genre": "Brand Activations", "keywords": "Red Bull Unforeseen, III Points Miami 2024, Mana Wynwood, brand activation case study, festival brand environment, Club Space residents", "url": "https://www.ghxstship.yachts/work/red-bull-unforeseen-motel"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghxstship.yachts/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://www.ghxstship.yachts/work"}, {"@type": "ListItem", "position": 3, "name": "Red Bull Unforeseen Motel", "item": "https://www.ghxstship.yachts/work/red-bull-unforeseen-motel"}]}` }} />
     </>
   );
 }

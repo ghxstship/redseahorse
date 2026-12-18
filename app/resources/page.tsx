@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Resources",
   description: "The GHXSTSHIP resource library, the Log, the Experiential Producer guide, the production glossary, the nine-phase course, and the four in-house platforms.",
   keywords: ["experiential production resources", "event production blog", "production glossary", "production lifecycle course", "event production software"],
-  alternates: { canonical: "https://ghxstship.tours/resources" },
+  alternates: { canonical: "https://www.ghxstship.yachts/resources" },
 };
 
 export default function Page() {
@@ -85,8 +85,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"CollectionPage","name":"GHXSTSHIP Resources","url":"https://ghxstship.tours/resources","description":"Field notes, guides, the production glossary, the nine-phase course, and the GHXSTSHIP platforms."}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ghxstship.tours/"},{"@type":"ListItem","position":2,"name":"Resources","item":"https://ghxstship.tours/resources"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"CollectionPage","name":"GHXSTSHIP Resources","url":"https://www.ghxstship.yachts/resources","description":"Field notes, guides, the production glossary, the nine-phase course, and the GHXSTSHIP platforms."}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ghxstship.yachts/"},{"@type":"ListItem","position":2,"name":"Resources","item":"https://www.ghxstship.yachts/resources"}]}` }} />
     </>
   );
 }

@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "FIFA World Cup Brazil Base Camp | Case Study",
   description: "FIFA World Cup Brazil Base Camp, team base camp operations in New Jersey for the 2026 FIFA World Cup.",
   keywords: ["World Cup 2026 base camp", "team base camp operations", "New Jersey", "sporting event operations", "tournament hospitality production"],
-  alternates: { canonical: "https://ghxstship.tours/work/fifa-world-cup-brazil-base-camp" },
+  alternates: { canonical: "https://www.ghxstship.yachts/work/fifa-world-cup-brazil-base-camp" },
   openGraph: {"siteName": "GHXSTSHIP", "type": "website", "locale": "en_US", "images": [{"url": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format", "width": 1200, "height": 630, "alt": "Football stadium pitch under floodlights"}]},
   twitter: {"card": "summary_large_image", "images": ["https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format"]},
 };
@@ -110,8 +110,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "FIFA World Cup Brazil Base Camp", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://ghxstship.tours/"}, "about": "Sporting Events", "locationCreated": {"@type": "Place", "name": "Team base camp", "address": "New Jersey, New Jersey"}, "genre": "Sporting Events", "keywords": "World Cup 2026 base camp, team base camp operations, New Jersey, sporting event operations, tournament hospitality production", "url": "https://ghxstship.tours/work/fifa-world-cup-brazil-base-camp"}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ghxstship.tours/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://ghxstship.tours/work"}, {"@type": "ListItem", "position": 3, "name": "FIFA World Cup Brazil Base Camp", "item": "https://ghxstship.tours/work/fifa-world-cup-brazil-base-camp"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "FIFA World Cup Brazil Base Camp", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://www.ghxstship.yachts/"}, "about": "Sporting Events", "locationCreated": {"@type": "Place", "name": "Team base camp", "address": "New Jersey, New Jersey"}, "genre": "Sporting Events", "keywords": "World Cup 2026 base camp, team base camp operations, New Jersey, sporting event operations, tournament hospitality production", "url": "https://www.ghxstship.yachts/work/fifa-world-cup-brazil-base-camp"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghxstship.yachts/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://www.ghxstship.yachts/work"}, {"@type": "ListItem", "position": 3, "name": "FIFA World Cup Brazil Base Camp", "item": "https://www.ghxstship.yachts/work/fifa-world-cup-brazil-base-camp"}]}` }} />
     </>
   );
 }
