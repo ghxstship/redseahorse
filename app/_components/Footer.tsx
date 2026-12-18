@@ -38,9 +38,6 @@ const RESOURCES = [
 
 const PLATFORMS = [
   { href: "https://ghxstship.tech/atlas", label: "Atlas" },
-  { href: "https://ghxstship.tech/atlas", label: "Compass" },
-  { href: "https://ghxstship.tech/atlas", label: "Gateway" },
-  { href: "https://ghxstship.tech/atlas", label: "Legend" },
 ];
 
 const SOCIAL = [

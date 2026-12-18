@@ -4,7 +4,7 @@ import Nav from "./_components/Nav";
 import Footer from "./_components/Footer";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ghxstship.yachts"),
+  metadataBase: new URL("https://www.ghxstship.yachts"),
   title: {
     // Short on purpose: search shows ~60 characters, and the four services
     // read better in the description than truncated out of a title.
