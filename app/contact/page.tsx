@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Start a Project",
   description: "Start a project with GHXSTSHIP, experiential design and production, venue and site operations, tour and talent management, and technology and systems engineering. Tell us what you're building and we'll scope it, crew it, and run it.",
   keywords: ["contact GHXSTSHIP", "start a project", "experiential production inquiry", "event production consultation"],
-  alternates: { canonical: "https://ghxstship.tours/contact" },
+  alternates: { canonical: "https://www.ghxstship.yachts/contact" },
 };
 
 export default function Page() {
@@ -80,7 +80,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"ContactPage","name":"Start a Project | GHXSTSHIP","url":"https://ghxstship.tours/contact","description":"Start a project with GHXSTSHIP: experiential design and production, venue and site operations, tour and talent management, and technology and systems engineering."}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"ContactPage","name":"Start a Project | GHXSTSHIP","url":"https://www.ghxstship.yachts/contact","description":"Start a project with GHXSTSHIP: experiential design and production, venue and site operations, tour and talent management, and technology and systems engineering."}` }} />
     </>
   );
 }

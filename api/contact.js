@@ -9,11 +9,11 @@
  *   RESEND_API_KEY  (required)  Resend key, re_...
  *   RESEND_FROM     (optional)  overrides the sender; must be on a Resend-verified
  *                               domain. Defaults to "GHXSTSHIP <ghxstship@atlvs.pro>":
- *                               deliberately atlvs.pro, not ghxstship.tours: an inquiry
+ *                               deliberately atlvs.pro, not ghxstship.yachts: an inquiry
  *                               becomes a project tracked in ATLVS, so the sending identity
  *                               matches the system that owns the record. atlvs.pro is the
- *                               verified domain in Resend; ghxstship.tours is NOT verified
- *                               there, so do not "correct" this to a .tours address:
+ *                               verified domain in Resend; ghxstship.yachts is NOT verified
+ *                               there, so do not "correct" this to a .yachts address:
  *                               Resend would reject every send. Must be bare
  *                               "email@example.com" or "Name <email@example.com>", with no
  *                               surrounding quotes (Vercel stores the value literally, and
@@ -33,7 +33,7 @@ var DEFAULT_FROM = BRAND + " <ghxstship@atlvs.pro>";
 // so auto-replies to third parties are suppressed if we ever fall back to it.
 var SHARED_SENDER_RE = /@resend\.dev>?\s*$/i;
 var DEFAULT_TO = "julian.clarkson@ghxstship.pro";
-var SITE = "https://ghxstship.tours";
+var SITE = "https://www.ghxstship.yachts";
 var EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
 // Brand palette, literal hex, because email clients support neither CSS
@@ -216,10 +216,10 @@ function social() {
     label("Follow along") +
     '<p style="margin:0">' +
     [
-      ["Instagram", "https://www.instagram.com/ghxstship.tours"],
+      ["Instagram", "https://www.instagram.com/ghxstship.pro"],
       ["LinkedIn", "https://www.linkedin.com/company/ghxstship"],
       ["YouTube", "https://www.youtube.com/@ghxstship"],
-      ["TikTok", "https://www.tiktok.com/@ghxstship.tours"],
+      ["TikTok", "https://www.tiktok.com/@ghxstship.pro"],
     ]
       .map(function (s) {
         return '<a class="e-accent" href="' + s[1] + '" style="font-family:' + FONT + ';font-weight:600;font-size:13px;color:' + C.accentText + ';text-decoration:none;margin-right:18px">' + s[0] + "</a>";

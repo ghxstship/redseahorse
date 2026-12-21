@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Industries",
   description: "The industries GHXSTSHIP serves: festivals and cultural moments, concerts and tours, brand activations, immersive experiences, sporting events, and TV, film and broadcast, plus premium hospitality, luxury retail, health and wellness, auto and motorsports, corporate and private, and philanthropy.",
   keywords: ["festival production company", "concert tour production", "brand activation agency", "immersive experience design", "sporting event production", "broadcast production company", "experiential production industries"],
-  alternates: { canonical: "https://ghxstship.tours/destinations" },
+  alternates: { canonical: "https://www.ghxstship.yachts/destinations" },
 };
 
 export default function Page() {
@@ -111,8 +111,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"CollectionPage","name":"GHXSTSHIP Industries","url":"https://ghxstship.tours/destinations","about":"The industries and kinds of projects GHXSTSHIP serves: festivals, concerts and tours, brand activations, immersive experiences, sporting events, and TV, film and broadcast."}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ghxstship.tours/"},{"@type":"ListItem","position":2,"name":"Industries","item":"https://ghxstship.tours/destinations"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"CollectionPage","name":"GHXSTSHIP Industries","url":"https://www.ghxstship.yachts/destinations","about":"The industries and kinds of projects GHXSTSHIP serves: festivals, concerts and tours, brand activations, immersive experiences, sporting events, and TV, film and broadcast."}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ghxstship.yachts/"},{"@type":"ListItem","position":2,"name":"Industries","item":"https://www.ghxstship.yachts/destinations"}]}` }} />
     </>
   );
 }

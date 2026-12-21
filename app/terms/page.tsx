@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "Terms of Use",
   description: "Terms of use for the GHXSTSHIP website: content ownership, trademarks, acceptable use, disclaimers, limitation of liability, and governing law.",
   keywords: ["GHXSTSHIP terms of use", "terms", "website terms", "trademarks"],
-  alternates: { canonical: "https://ghxstship.tours/terms" },
+  alternates: { canonical: "https://www.ghxstship.yachts/terms" },
 };
 
 export default function Page() {
@@ -84,7 +84,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"WebPage","name":"Terms of Use | GHXSTSHIP","url":"https://ghxstship.tours/terms","description":"Terms of use for the GHXSTSHIP website: content ownership, trademarks, acceptable use, disclaimers, and governing law.","dateModified":"2026-07-24"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"WebPage","name":"Terms of Use | GHXSTSHIP","url":"https://www.ghxstship.yachts/terms","description":"Terms of use for the GHXSTSHIP website: content ownership, trademarks, acceptable use, disclaimers, and governing law.","dateModified":"2026-07-24"}` }} />
     </>
   );
 }

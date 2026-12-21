@@ -115,7 +115,7 @@ const OUTLET_TIERS = {
 
 // Never inventory ourselves, and never inventory a SERP wrapper.
 const DROP_HOSTS = [
-  "ghxstship.tours", "atlvs.pro", "ghxstship.pro",
+  "ghxstship.yachts", "atlvs.pro", "ghxstship.pro",
   "google.", "bing.com", "duckduckgo.com", "facebook.com", "instagram.com",
   "x.com", "twitter.com", "pinterest.", "reddit.com", "tiktok.com",
   "linkedin.com", "youtube.com",

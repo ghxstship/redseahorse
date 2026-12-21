@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Production Manager",
   description: "Production Manager role at GHXSTSHIP, own on-site load-in, build, crew calls, and the day-of standard for experiential and entertainment productions. Miami, full-time.",
   keywords: ["production manager job", "live event production manager", "festival production jobs", "experiential production careers", "Miami event production jobs"],
-  alternates: { canonical: "https://ghxstship.tours/careers/role" },
+  alternates: { canonical: "https://www.ghxstship.yachts/careers/role" },
 };
 
 export default function Page() {
@@ -89,7 +89,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"JobPosting","title":"Production Manager","description":"Own on-site load-in, build, crew calls, and the day-of standard for experiential and entertainment productions.","datePosted":"2026-06-06","employmentType":"FULL_TIME","hiringOrganization":{"@type":"Organization","name":"GHXSTSHIP","sameAs":"https://ghxstship.tours/"},"jobLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Miami","addressRegion":"FL","addressCountry":"US"}},"industry":"Experiential Production"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"JobPosting","title":"Production Manager","description":"Own on-site load-in, build, crew calls, and the day-of standard for experiential and entertainment productions.","datePosted":"2026-06-06","employmentType":"FULL_TIME","hiringOrganization":{"@type":"Organization","name":"GHXSTSHIP","sameAs":"https://www.ghxstship.yachts/"},"jobLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Miami","addressRegion":"FL","addressCountry":"US"}},"industry":"Experiential Production"}` }} />
     </>
   );
 }

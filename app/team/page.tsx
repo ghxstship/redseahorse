@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "The Team",
   description: "Meet the GHXSTSHIP team, the senior management team of executive producers, production directors, project managers, logistics and operations leads, and technical directors who deliver every experiential project.",
   keywords: ["GHXSTSHIP team", "executive producer", "production director", "project manager", "operations director", "experiential production leadership"],
-  alternates: { canonical: "https://ghxstship.tours/team" },
+  alternates: { canonical: "https://www.ghxstship.yachts/team" },
 };
 
 export default function Page() {
@@ -103,7 +103,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"AboutPage","name":"The Team | GHXSTSHIP","url":"https://ghxstship.tours/team","description":"The senior management team of executive producers, production directors, project managers, logistics and operations leads, and technical directors who deliver every GHXSTSHIP project."}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"AboutPage","name":"The Team | GHXSTSHIP","url":"https://www.ghxstship.yachts/team","description":"The senior management team of executive producers, production directors, project managers, logistics and operations leads, and technical directors who deliver every GHXSTSHIP project."}` }} />
     </>
   );
 }

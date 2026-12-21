@@ -21,7 +21,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "data/glossary.json").read_text())
 OUT = ROOT / "ui_kits/website/resources/glossary.html"
-SITE = "https://ghxstship.tours"
+SITE = "https://www.ghxstship.yachts"
 URL = f"{SITE}/resources/glossary"
 
 REF = (ROOT / "ui_kits/website/resources/index.html").read_text()

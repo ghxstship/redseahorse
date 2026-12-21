@@ -1,6 +1,6 @@
 # GHXSTSHIP Site: Full Codebase Audit & Optimization Plan
 
-**Date:** 2026-06-09 · **Scope:** every line of the production surface, `app/**` (27 pages), `scripts/generate-pages.py`, `public/*.js` (5 enhancers), `api/contact.js`, the 4 kit CSS files, configs (`next.config.mjs`, `vercel.json`, `tsconfig.json`, deploy workflow), `robots.txt`/`sitemap.xml`, plus live-site probes of `ghxstship.tours`.
+**Date:** 2026-06-09 · **Scope:** every line of the production surface, `app/**` (27 pages), `scripts/generate-pages.py`, `public/*.js` (5 enhancers), `api/contact.js`, the 4 kit CSS files, configs (`next.config.mjs`, `vercel.json`, `tsconfig.json`, deploy workflow), `robots.txt`/`sitemap.xml`, plus live-site probes of the then-live site on the former .tours domain, now retired; the site serves at `www.ghxstship.yachts`.
 
 **Status: PLAN FOR APPROVAL, no code has been changed.**
 
@@ -9,7 +9,7 @@
 ## Architecture (as found, verified)
 
 - Next.js 16 static export (`output: 'export'`). `scripts/generate-pages.py` converts `ui_kits/website/*.html` (the design source of truth) into `app/**/page.tsx` on every `prebuild`/`predev`, **wiping everything in `app/` except `layout.tsx` and `_components/`**.
-- Production hosting is **Vercel** (`www.ghxstship.tours`; apex 308s → www). `api/contact.js` is a Vercel serverless function using Resend, **verified live and working** (`POST /api/contact/` → `200 {"ok":true}`; the non-slash path 308s first).
+- Production hosting is **Vercel** (then the www host of the former .tours domain; apex 308s → www). `api/contact.js` is a Vercel serverless function using Resend, **verified live and working** (`POST /api/contact/` → `200 {"ok":true}`; the non-slash path 308s first).
 - A GitHub Actions workflow also deploys the static `out/` to **GitHub Pages** (mirror; no API there, the form's mailto fallback covers it by design).
 - Client JS (`site-form.js`, `motion.js`, `journey.js`, `hscroll.js`, `phase-detail.js`) is progressive enhancement, loaded via `<script defer>` in the root layout.
 
@@ -21,7 +21,7 @@ This architecture is sound for a marketing site. Nothing below proposes changing
 
 | # | Decision | Status |
 |---|---|---|
-| D1 | **Canonical domain** → apex is canonical. | **Done (2026-07-27).** Vercel → Project → Settings → Domains: `ghxstship.tours` now connects to Production, and `www.ghxstship.tours` 308s → apex (previously the reverse, so every canonical URL and sitemap entry pointed at a redirecting host). No code change; all code already pointed at the apex. Verified live: apex `200`, www `308 → https://ghxstship.tours/`. |
+| D1 | **Canonical domain** → apex is canonical. | **Done (2026-07-27).** Vercel → Project → Settings → Domains: the .tours apex now connects to Production, and its www host 308s → apex (previously the reverse, so every canonical URL and sitemap entry pointed at a redirecting host). No code change; all code already pointed at the apex. Verified live: apex `200`, www `308 →` the .tours apex. That domain is now retired; GHXSTSHIP.yachts serves at `www.ghxstship.yachts`, whose apex 308s → www. |
 | D2 | **Résumé uploads** → real Resend attachments. | **Done.** `site-form.js` validates (PDF/Word, ≤3 MB), base64-encodes, and sends `attachments`; `api/contact.js` re-validates (type, size, filename, base64, max 2) and forwards to Resend on the studio notification. Apply form shows a "PDF or Word · up to 3 MB" hint. Also fixed a pre-existing validation deadlock: stale `setCustomValidity` errors blocked all resubmission; custom validity now clears on input/change. Verified: mocked-handler tests (valid/bogus/oversize/traversal) + in-browser end-to-end on /careers/apply/ and regression on /contact/. |
 | D3 | **GitHub Pages mirror** → killed. | **Done.** `.github/workflows/deploy.yml` removed (mirror added no value over Vercel). Optionally also disable Pages in the GitHub repo settings. |
 

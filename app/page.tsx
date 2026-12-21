@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "GHXSTSHIP | Experiential Production | Miami, FL",
   description: "One accountable partner for live and experiential projects: design and production, venue and site operations, tour and talent management, and technology. Miami HQ.",
   keywords: ["experiential design and production", "venue and site operations", "tour and talent management", "technology and systems engineering", "event production company", "live event operations", "tour management company", "experiential technology"],
-  alternates: { canonical: "https://ghxstship.tours/" },
+  alternates: { canonical: "https://www.ghxstship.yachts/" },
   openGraph: {"siteName": "GHXSTSHIP", "type": "website", "locale": "en_US", "title": "GHXSTSHIP | Experiential Production | Miami, FL", "images": [{"url": "/og/default.png", "width": 1200, "height": 630, "alt": "The GHXSTSHIP flag, white on black"}]},
   twitter: {"card": "summary_large_image", "images": ["/og/default.png"]},
 };
@@ -87,14 +87,14 @@ export default function Page() {
     <article className="svc-card"><div className="bar"></div><p className="role">The Experiential Producer</p><h3>Experiential Design &amp; Production</h3><p>We design and build the experience. Concept, scope, schedule, budget, fabrication, staging, and the finish, owned end to end.</p><Link href="/services/experiential-design-production" className="more">Explore the service →</Link></article>
     <article className="svc-card"><div className="bar"></div><p className="role">The Operations Director</p><h3>Venue &amp; Site Operations</h3><p>We run the room and the ground. Programming, bookings, logistics, staffing, safety, facility and vendor operations, clockwork at any scale.</p><Link href="/services/venue-site-operations" className="more">Explore the service →</Link></article>
     <article className="svc-card"><div className="bar"></div><p className="role">The Tour Manager</p><h3>Tour &amp; Talent Management</h3><p>We move the show and the people in it. Routing, advancing, artist relations, travel, settlement, and the run of show, city after city.</p><Link href="/services/tour-talent-management" className="more">Explore the service →</Link></article>
-    <article className="svc-card"><div className="bar"></div><p className="role">The Production OS</p><h3>Technology &amp; Systems Engineering</h3><p>We give the team its instruments. ATLVS, COMPVSS, GVTEWAY &amp; LEG3ND, the console, the field app, the public interface, and the knowledge layer, plus the show technology we specify and install.</p><Link href="/services/technology-systems-engineering" className="more">Explore the service →</Link></article>
+    <article className="svc-card"><div className="bar"></div><p className="role">The Production OS</p><h3>Technology &amp; Systems Engineering</h3><p>We give the team its instruments. Atlas, Compass, Gateway &amp; Legend, the console, the field app, the public interface, and the knowledge layer, plus the show technology we specify and install.</p><Link href="/services/technology-systems-engineering" className="more">Explore the service →</Link></article>
   </div>
 </div></section>
 
 <section className="wrap sec-pad" id="course">
   <p className="kicker">The Process</p>
   <h2 className="sec-h2">9 Phases, First Line to Wrap.</h2>
-  <p className="lede">Every engagement runs the same nine-phase XPMS 2.6 production lifecycle: Discover through Close. Every phase has deliverables and a name next to them, so you always know who owns what.</p>
+  <p className="lede">Every engagement runs the same nine-phase production lifecycle: Discover through Close. Every phase has deliverables and a name next to them, so you always know who owns what.</p>
   <div className="phases">
     <div className="phase done"><div className="dot">1</div><div className="nm">Discover</div></div>
     <div className="phase done"><div className="dot">2</div><div className="nm">Design</div></div>
@@ -121,8 +121,8 @@ export default function Page() {
     </div>
 </div>
 </section></main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Organization","name":"GHXSTSHIP","url":"https://ghxstship.tours/","logo":"https://ghxstship.tours/assets/logo-ghostship-skull.svg","description":"Professional services firm for live and experiential projects: experiential design and production, venue and site operations, tour and talent management, and technology and systems engineering.","address":{"@type":"PostalAddress","addressLocality":"Miami","addressRegion":"FL","addressCountry":"US"},"sameAs":["https://www.instagram.com/ghxstship.tours","https://www.linkedin.com/company/ghxstship","https://www.youtube.com/@ghxstship","https://www.tiktok.com/@ghxstship.tours"]}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"ProfessionalService","name":"GHXSTSHIP","url":"https://ghxstship.tours/","areaServed":"US","makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Experiential Design and Production"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Venue and Site Operations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tour and Talent Management"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Technology and Systems Engineering"}}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Organization","name":"GHXSTSHIP","url":"https://www.ghxstship.yachts/","logo":"https://www.ghxstship.yachts/assets/logo-ghostship-skull.svg","description":"Professional services firm for live and experiential projects: experiential design and production, venue and site operations, tour and talent management, and technology and systems engineering.","address":{"@type":"PostalAddress","addressLocality":"Miami","addressRegion":"FL","addressCountry":"US"},"sameAs":["https://www.instagram.com/ghxstship.pro","https://www.linkedin.com/company/ghxstship","https://www.youtube.com/@ghxstship","https://www.tiktok.com/@ghxstship.pro"]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"ProfessionalService","name":"GHXSTSHIP","url":"https://www.ghxstship.yachts/","areaServed":"US","makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Experiential Design and Production"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Venue and Site Operations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tour and Talent Management"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Technology and Systems Engineering"}}]}` }} />
     </>
   );
 }

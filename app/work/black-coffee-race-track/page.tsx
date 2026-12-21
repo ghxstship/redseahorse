@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Black Coffee at the Race Track | Case Study",
   description: "Black Coffee at the Race Track, the first dance music event ever staged at Hialeah Park, the 1922 racetrack, presented by Club Space for Miami Music Week 2026 with Carlita and Kaz James.",
   keywords: ["Hialeah Park racetrack event", "Black Coffee Miami", "Miami Music Week 2026", "Club Space", "open-air festival production", "racetrack event production"],
-  alternates: { canonical: "https://ghxstship.tours/work/black-coffee-race-track" },
+  alternates: { canonical: "https://www.ghxstship.yachts/work/black-coffee-race-track" },
   openGraph: {"siteName": "GHXSTSHIP", "type": "website", "locale": "en_US", "images": [{"url": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format", "width": 1200, "height": 630, "alt": "Open-air crowd at a racetrack show at dusk"}]},
   twitter: {"card": "summary_large_image", "images": ["https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format"]},
 };
@@ -128,8 +128,8 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Black Coffee at the Race Track", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://ghxstship.tours/"}, "about": "Concert & Tour Production", "locationCreated": {"@type": "Place", "name": "Hialeah Park", "address": "The historic racetrack, Hialeah, Miami"}, "genre": "Concert & Tour Production", "keywords": "Hialeah Park racetrack event, Black Coffee Miami, Miami Music Week 2026, Club Space, open-air festival production, racetrack event production", "url": "https://ghxstship.tours/work/black-coffee-race-track"}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ghxstship.tours/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://ghxstship.tours/work"}, {"@type": "ListItem", "position": 3, "name": "Black Coffee at the Race Track", "item": "https://ghxstship.tours/work/black-coffee-race-track"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Black Coffee at the Race Track", "creator": {"@type": "Organization", "name": "GHXSTSHIP", "url": "https://www.ghxstship.yachts/"}, "about": "Concert & Tour Production", "locationCreated": {"@type": "Place", "name": "Hialeah Park", "address": "The historic racetrack, Hialeah, Miami"}, "genre": "Concert & Tour Production", "keywords": "Hialeah Park racetrack event, Black Coffee Miami, Miami Music Week 2026, Club Space, open-air festival production, racetrack event production", "url": "https://www.ghxstship.yachts/work/black-coffee-race-track"}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ghxstship.yachts/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://www.ghxstship.yachts/work"}, {"@type": "ListItem", "position": 3, "name": "Black Coffee at the Race Track", "item": "https://www.ghxstship.yachts/work/black-coffee-race-track"}]}` }} />
     </>
   );
 }

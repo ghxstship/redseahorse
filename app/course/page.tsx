@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "The Course",
   description: "The GHXSTSHIP Course is the nine-phase XPMS 2.6 experiential production lifecycle: Discover, Design, Advance, Procure, Build, Install, Operate, Amplify, and Close, the same nine gated phases every build runs, from the first conversation to archive handover.",
   keywords: ["production lifecycle", "XPMS 2.6", "nine-phase production lifecycle", "event production process", "experiential production phases", "production management methodology", "live event production planning", "ATLVS Coordinate Matrix", "department classes", "90 coordinates"],
-  alternates: { canonical: "https://ghxstship.tours/course" },
+  alternates: { canonical: "https://www.ghxstship.yachts/course" },
 };
 
 export default function Page() {
@@ -226,7 +226,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Organization","name":"GHXSTSHIP","url":"https://ghxstship.tours/","logo":"https://ghxstship.tours/assets/logo-ghostship-skull.svg","description":"Professional services firm for live and experiential projects: experiential design and production, venue and site operations, tour and talent management, and technology and systems engineering.","sameAs":["https://www.instagram.com/ghxstship.tours","https://www.linkedin.com/company/ghxstship","https://www.youtube.com/@ghxstship","https://www.tiktok.com/@ghxstship.tours"]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Organization","name":"GHXSTSHIP","url":"https://www.ghxstship.yachts/","logo":"https://www.ghxstship.yachts/assets/logo-ghostship-skull.svg","description":"Professional services firm for live and experiential projects: experiential design and production, venue and site operations, tour and talent management, and technology and systems engineering.","sameAs":["https://www.instagram.com/ghxstship.pro","https://www.linkedin.com/company/ghxstship","https://www.youtube.com/@ghxstship","https://www.tiktok.com/@ghxstship.pro"]}` }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Service","serviceType":"Experiential design and production","name":"Experiential Design and Production","provider":{"@type":"Organization","name":"GHXSTSHIP"},"areaServed":"Worldwide","description":"End-to-end design and production of live and experiential projects, concept, scope, schedule, budget, fabrication, staging, technical production, and show calling."}` }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Service","serviceType":"Venue and site operations","name":"Venue and Site Operations","provider":{"@type":"Organization","name":"GHXSTSHIP"},"areaServed":"Worldwide","description":"Venue and site operations, programming, bookings, logistics, crew and workforce, compliance, facility and vendor operations, and day-of operations for events, venues, and activations."}` }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Service","serviceType":"Tour and talent management","name":"Tour and Talent Management","provider":{"@type":"Organization","name":"GHXSTSHIP"},"areaServed":"Worldwide","description":"Tour and talent management, routing, advancing, artist relations, travel, settlement, and the run of show, city after city."}` }} />

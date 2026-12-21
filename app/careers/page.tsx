@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Careers",
   description: "Open roles at GHXSTSHIP, production, operations, and technology roles for experiential and entertainment production in Miami, Las Vegas, New York, and Los Angeles.",
   keywords: ["event production jobs", "experiential production careers", "production manager jobs", "live event operations jobs", "technical director jobs", "festival production careers"],
-  alternates: { canonical: "https://ghxstship.tours/careers" },
+  alternates: { canonical: "https://www.ghxstship.yachts/careers" },
 };
 
 export default function Page() {
@@ -88,7 +88,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"CollectionPage","name":"GHXSTSHIP Careers","url":"https://ghxstship.tours/careers","description":"Open roles at GHXSTSHIP, production, operations, and technology roles for experiential and entertainment production."}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"CollectionPage","name":"GHXSTSHIP Careers","url":"https://www.ghxstship.yachts/careers","description":"Open roles at GHXSTSHIP, production, operations, and technology roles for experiential and entertainment production."}` }} />
     </>
   );
 }

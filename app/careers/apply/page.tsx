@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "Apply",
   description: "Apply to join the GHXSTSHIP crew, production, operations, and technology roles in experiential and entertainment production. Apprenticeships available.",
   keywords: ["apply GHXSTSHIP", "event production application", "experiential production jobs", "production crew application", "live event careers"],
-  alternates: { canonical: "https://ghxstship.tours/careers/apply" },
+  alternates: { canonical: "https://www.ghxstship.yachts/careers/apply" },
 };
 
 export default function Page() {
@@ -68,7 +68,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"WebPage","name":"Apply | GHXSTSHIP Careers","url":"https://ghxstship.tours/careers/apply","description":"Apply to join the GHXSTSHIP crew, production, operations, and technology roles in experiential and entertainment production."}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"WebPage","name":"Apply | GHXSTSHIP Careers","url":"https://www.ghxstship.yachts/careers/apply","description":"Apply to join the GHXSTSHIP crew, production, operations, and technology roles in experiential and entertainment production."}` }} />
     </>
   );
 }

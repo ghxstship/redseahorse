@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "The Story",
   description: "GHXSTSHIP is a professional services firm for live and experiential projects, experiential design and production, venue and site operations, tour and talent management, and technology and systems engineering, in Miami, Chicago, Los Angeles, New York City, Nashville, Denver, Las Vegas, and Phoenix.",
   keywords: ["about GHXSTSHIP", "experiential production company", "experiential design and production", "venue and site operations", "tour and talent management", "technology and systems engineering"],
-  alternates: { canonical: "https://ghxstship.tours/about" },
+  alternates: { canonical: "https://www.ghxstship.yachts/about" },
 };
 
 export default function Page() {
@@ -79,7 +79,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"AboutPage","name":"The Story | GHXSTSHIP","url":"https://ghxstship.tours/about","description":"GHXSTSHIP is a professional services firm for live and experiential projects: experiential design and production, venue and site operations, tour and talent management, and technology and systems engineering."}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"AboutPage","name":"The Story | GHXSTSHIP","url":"https://www.ghxstship.yachts/about","description":"GHXSTSHIP is a professional services firm for live and experiential projects: experiential design and production, venue and site operations, tour and talent management, and technology and systems engineering."}` }} />
     </>
   );
 }

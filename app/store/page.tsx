@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Store | Merch & Gear",
   description: "The GHXSTSHIP Store, branded apparel, prints, and gear from the experiential production company. Sitewear, Streetwear, and Performancewear. Checkout runs on GVTEWAY.",
   keywords: ["GHXSTSHIP merch", "crew apparel", "event production gear", "branded workwear"],
-  alternates: { canonical: "https://ghxstship.tours/store" },
+  alternates: { canonical: "https://www.ghxstship.yachts/store" },
 };
 
 export default function Page() {
@@ -104,7 +104,7 @@ export default function Page() {
 
 
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Store","name":"The GHXSTSHIP Store","url":"https://ghxstship.tours/store","description":"Branded apparel, prints, and gear from GHXSTSHIP.","brand":{"@type":"Brand","name":"GHXSTSHIP"}}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Store","name":"The GHXSTSHIP Store","url":"https://www.ghxstship.yachts/store","description":"Branded apparel, prints, and gear from GHXSTSHIP.","brand":{"@type":"Brand","name":"GHXSTSHIP"}}` }} />
     </>
   );
 }

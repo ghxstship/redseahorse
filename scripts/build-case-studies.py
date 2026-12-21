@@ -25,7 +25,7 @@ import html
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "ui_kits/website/work"
-SITE = "https://ghxstship.tours"
+SITE = "https://www.ghxstship.yachts"
 
 studies = json.loads((ROOT / "data/case-studies.json").read_text())["studies"]
 press = json.loads((ROOT / "data/press/inventory.json").read_text())["entries"]
