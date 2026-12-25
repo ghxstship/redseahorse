@@ -5,6 +5,16 @@
   "installCommand": "pnpm install --frozen-lockfile",
   "redirects": [
     {
+      "source": "/gallery",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/gallery/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/solutions",
       "destination": "/services/",
       "permanent": true
